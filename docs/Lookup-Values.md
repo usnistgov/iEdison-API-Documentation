@@ -17,6 +17,7 @@ List of available Agreement Types
 | Contract |
 | ACT = DoE Specific |
 | Other Funding Agreement |
+| Other Transaction Authority |
 
 ## Award Type
 
@@ -346,6 +347,8 @@ List of available Patent Application Types
 | PVP | Plant Variety Protection | Active Patent application type. This can be used in the Patent create and update API requests. |
 | RCE | Request for Continued Examination | Non-Active Patent application type. This can NOT be used in the Patent create and update API requests. |
 | PCT | PCT Designating the US | Active Patent application type. This can be used in the Patent create and update API requests. |
+| PLANT | Plant Patents | Active Patent application type.  This can be used in Patent create and update API requests. |
+| DES | Design Patents | Active Patent appliation type.  This can be used in Patent create and update API requests. | 
 
 ## Patent Status
 
