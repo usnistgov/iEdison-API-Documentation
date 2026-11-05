@@ -17,7 +17,7 @@ List of available Agreement Types
 | Contract |
 | ACT = DoE Specific |
 | Other Funding Agreement |
-| Other Transaction Authority |
+| Other Transaction Authority (OTA) |
 
 ## Award Type
 
