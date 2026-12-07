@@ -1,13 +1,10 @@
----
-layout: default
-title: Utilization API Reference
----
-
 # Utilization API Reference
 
 The Utilization API allows an organization/agency to create, update, and search for an existing utilization record. The information required to submit a request will depend on the reporting year and the latest stage of development specified. The graphic below shows what reporting years each version supports.
 
 ![Figure 9-1: Utilization API Versions](./images/9-1.png)
+
+![Figure 91: Utilization API Versions]
 
 The latest version of the Create Utilization API, Version 3 (v3) contains the following changes:
 
@@ -106,6 +103,7 @@ The table below lists the attributes that will be included in the utilizationReq
 | fdaApprovalType | The type of the FDA approved commercial product. Please refer to Section 12.16 for a list of acceptable utilization Commercial Product Type values. | No | String | 15 | v2+ |
 | govtReviewStatus | The status of the FDA approved commercial product. Please refer to Section 12.17 for a list of acceptable utilization Government Review Status values. | No | String | 10 | v2+ |
 | publicInd | The public announced indicator flag if the FDA approved commercial product. Please refer to Section 12.18 for a list of acceptable utilization commercial product Public Announced values. | No | String | 3 | v2+ |
+| equityRetained | For each licensee listed in Question 4 (exclusive licensee) and Question 5 (non-exclusive licensee), was equity retained in the designated reporting period as part of the license? | No | String ("Y"/"N") | 1 | v3+ |
 
 ### Response Parameters
 
