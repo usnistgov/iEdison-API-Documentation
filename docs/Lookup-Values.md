@@ -30,7 +30,7 @@ List of the Invention funding agreement Award types
 
 ## Country List
 
-A list of valid country Names and FIPs Country Codes.
+A list of valid country Names and FIPs Country Codes.  Follow the individual field's description to use the correct value for the API requests.
 
 | Name | FIPs Country Codes |
 |------|-------------------|
@@ -364,9 +364,9 @@ The iEdison Patent status list of value.
 
 ## States List
 
-The 2-letter code for U.S. states and territories. For use contractorState and Utilization Manufacturing locations. Use the appropriate 'Code' for in the request.
+A list of State Name and 2-letter code for U.S. states and territories. Follow the individual field's description to use the correct value for the API requests.
 
-| Name | Code |
+| State Name | Code |
 |------|------|
 | ALABAMA | AL |
 | ALASKA | AK |

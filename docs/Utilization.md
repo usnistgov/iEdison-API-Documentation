@@ -92,8 +92,8 @@ The table below lists the attributes that will be included in the utilizationReq
 | manufacturers | The manufacturers for the manufacturing commercial product. | Yes | Array [JSON Object] | | v2+ |
 | manufacturerName | The name of the manufacturer. | Yes | String | 255 | v2+ |
 | productLocation | The manufacturing production location(s). | Yes | Array [JSON Object] | | v2+ |
-| country | The manufacturing country for the location. Refer to Section 12.4 for a list of valid values. | No | String | 30 | v2+ |
-| state | The manufacturing state for the location for applicable country. Refer to Section 12.14 for a list of valid values. | No | String | 14 | v2+ |
+| country | The manufacturing country for the location. Refer to [Section 12.4](https://pages.nist.gov/iEdison-API-Documentation/docs/Lookup-Values.html#country-list) for a list of valid **Country Name** values to use for this field. | No | String | 30 | v2+ |
+| state | The manufacturing state for the location for applicable country. Refer to [Section 12.14](https://pages.nist.gov/iEdison-API-Documentation/docs/Lookup-Values.html#states-list) for a list of valid **State Name** values. | No | String | 14 | v2+ |
 | firstDate | The first date of manufacturing. Required if DOE is one of the funding agencies for the Invention Report this utilization is associated with. Format: MM/DD/YYYY | Yes (Conditionally) | String | 10 | v2+ |
 | firstDateType | The type for the first date of manufacturing. Refer to 12.19 for a list of acceptable type values. Required if DOE is one of the funding agencies for the Invention Report this utilization is associated with. | Yes (Conditionally) | String | 8 | v2+ |
 | productQuantity | The total number of products at the manufacturing location. Required if DOE is one of the funding agencies for the Invention Report this utilization is associated with. | Yes (Conditionally) | Integer | | v2+ |
@@ -252,8 +252,8 @@ The create, update, and search Utilization API shares the same utilizationRespon
 | manufacturerName | The name of the manufacturer | String | v2+ |
 | productLocation | The manufacturing production location(s). Object attributes below. | Array [JSON Object] | v2+ |
 | id | The unique identifier for the manufacturing production location record. | Integer | v3+ |
-| country | The manufacturing country for the location. Refer to Section 12.4 for a list of valid values. | String | v2+ |
-| state | The manufacturing state for the location for applicable country. Refer to Section 12.14 for a list of valid values. | String | v2+ |
+| country | The manufacturing country name for the location. Refer to [Section 12.4](https://pages.nist.gov/iEdison-API-Documentation/docs/Lookup-Values.html#country-list) for a list of valid **Country Name** values. | String | v2+ |
+| state | The manufacturing state for the location for applicable country. Refer to [Section 12.14](https://pages.nist.gov/iEdison-API-Documentation/docs/Lookup-Values.html#states-list) for a list of valid **State Name** values. | String | v2+ |
 | firstDate | The first date of manufacturing. | String | v2+ |
 | firstDateType | The type for the first date of manufacturing. Please refer to Section 12.19 for a list of valid values. | String | v2+ |
 | productQuantity | The total number of products at the manufacturing location. | Integer | v2+ |
