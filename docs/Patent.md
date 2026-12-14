@@ -79,7 +79,7 @@ The table below lists the attributes that will be included in the patentRequest 
 | fedAgency | If the inventor is a federal employee, the agency the inventor works for. Click here for a list of valid abbreviations. | No | String | 80 | v1+ |
 | **foreignFilings** | **Patent Foreign Filing** | **No** | **Array [JSON Object]** | | **v1+** |
 | | The countryName and filingDate do not have to be unique. Users can enter Foreign Filings from the same country on the same date. | | | | |
-| countryName | The country name of the foreign filing. The country name does not have to be unique. Refer to Section 12.4 for a list of valid country Name values. | Yes | String | 15 | v1+ |
+| countryName | The country name of the foreign filing. The country name does not have to be unique. Refer to [Section 12.4](https://pages.nist.gov/iEdison-API-Documentation/docs/Lookup-Values.html#country-list) for a list of valid **Country Name** values. | Yes | String | 15 | v1+ |
 | status | The foreign filing status for the Patent. Refer to Section 12.6 for a list of valid values. | Yes | String | | v1+ |
 | filingDate | The date that the foreign Patent was issued. Format: MM/DD/YYYY | Yes | String | 10 | v1+ |
 | **explanatoryNotes** | **Explanatory notes are used to note information about the report.** | **No** | **JSON Object** | | **v1+** |
