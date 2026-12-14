@@ -270,8 +270,8 @@ The decision of the agency as to how to proceed with the technology. This field 
 |-------|-------|
 | Government Does Not Retain Rights | Active status to allow for agency clients to use in the request only. Organization can only view this in response data. |
 | Government Retains Rights | Active status to allow for agency clients to use in the request only. Organization can only view this in response data. |
-| Not Elect Title – Waive to Government | Non-Active status for response data view only. This shall not be used in the request for create or update. |
-| Not Elect Title – Waive to Third Party | Non-Active status for response data view only. This shall not be used in the request for create or update. |
+| Not Elect Title - Waive to Government | Non-Active status for response data view only. This shall not be used in the request for create or update. |
+| Not Elect Title - Waive to Third Party | Non-Active status for response data view only. This shall not be used in the request for create or update. |
 | Request for Inventor Waiver | Non-Active status for response data view only. This shall not be used in the request for create or update. |
 | Assignment Approved | Non-Active status for response data view only. This shall not be used in the request for create or update. |
 | Assignment Denied | Non-Active status for response data view only. This shall not be used in the request for create or update. |
