@@ -2,8 +2,8 @@ stages:
   - sync
 
 variables:
-  GITHUB_REPO: "usnistgov/iEdison-API-Documentation"
-  GITHUB_BRANCH: "nist-pages"
+  GITHUB_REPO: "hichamnist/iEdison-API-Documentation"
+  GITHUB_BRANCH: "main"
 
 sync-docs-to-github:
   stage: sync
